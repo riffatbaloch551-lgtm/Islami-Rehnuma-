@@ -1,0 +1,6 @@
+{
+  "name": "Islami Rehnuma",
+  "description": "A clean, modern Islamic web app featuring prayer times, Quran reading with Urdu translation, Tasbeeh counter, and daily quotes.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
